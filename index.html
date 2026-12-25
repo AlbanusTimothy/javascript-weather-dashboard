@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b35">
+
+    <link rel="shortcut icon" href="assets/weather.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
+
+    <title>Weatherly | Weather Dashboard</title>
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+            <a href="#" class="brand">
+                <span class="brand-icon">☀</span>
+                <span>Weatherly</span>
+            </a>
+
+            <div class="header-label">
+                <span class="status-dot"></span>
+                Live Weather Dashboard
+            </div>
+        </header>
+
+        <!-- Search -->
+        <section class="search-section">
+            <div class="search-content">
+                <p class="eyebrow">WEATHER FORECAST</p>
+                <h1>Discover the weather<br>where you are.</h1>
+                <p class="subtitle">
+                    Get real-time weather conditions and stay ahead of the forecast.
+                </p>
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="text"
+                        id="input-box"
+                        class="input-box"
+                        placeholder="Search for a city..."
+                        autocomplete="off"
+                    >
+
+                    <button id="button" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="weather-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURRENT CONDITIONS</p>
+                    <h2>Today's Weather</h2>
+                </div>
+
+                <span class="live-label">
+                    <span class="status-dot"></span>
+                    LIVE
+                </span>
+            </div>
+
+            <div class="weather-card">
+
+                <div class="weather-main">
+
+                    <div class="location">
+                        <div class="city" id="city">
+                            Search for a city
+                        </div>
+
+                        <div class="date" id="date">
+                            Current local date
+                        </div>
+                    </div>
+
+                    <div class="temperature-container">
+                        <div class="temp" id="temp">--°</div>
+
+                        <div class="weather" id="weather">
+                            Weather condition
+                        </div>
+
+                        <div class="min-max" id="min-max">
+                            H: --° &nbsp; L: --°
+                        </div>
+                    </div>
+
+                    <div class="img" id="img">
+                        <span>🌤️</span>
+                    </div>
+
+                </div>
+
+                <!-- Weather Statistics -->
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <div class="detail-icon" id="himg">💧</div>
+                        <div>
+                            <p>Humidity</p>
+                            <h3 class="humidity" id="humidity">--%</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <div class="detail-icon" id="wimg">💨</div>
+                        <div>
+                            <p>Wind Speed</p>
+                            <h3 class="wind" id="wind">-- m/s</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <div class="detail-icon" id="pimg">🌡️</div>
+                        <div>
+                            <p>Pressure</p>
+                            <h3 class="pressure" id="pressure">-- hPa</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Forecast Chart -->
+        <section class="forecast-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WEATHER ANALYTICS</p>
+                    <h2>Temperature Overview</h2>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div id="myChart" style="width: 100%; height: 300px;"></div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>
+                Made with ❤️ by
+                <a href="https://github.com/AlbanusTimothy" target="_blank" rel="noopener noreferrer">
+                    Albanus Timothy
+                </a>
+            </p>
+
+            <p class="footer-caption">
+                Weather information powered by OpenWeatherMap
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
